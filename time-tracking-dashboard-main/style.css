@@ -1,0 +1,223 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+:root{
+    --Blue: hsl(246, 80%, 60%);
+    --Light: hsl(15, 100%, 70%);
+    --Soft1: hsl(195, 74%, 62%);
+    --Light2:hsl(348, 100%, 68%);
+    --Lime:  hsl(145, 58%, 55%);
+    --Violet:hsl(264, 64%, 52%);
+    --Soft:  hsl(43, 84%, 65%);
+    --blue1: hsl(226, 43%, 10%);
+--blue2: hsl(235, 46%, 20%);
+--blue3: hsl(235, 45%, 61%);
+--PaleBlue: hsl(236, 100%, 87%);
+--Verydarkblue: hsl(226, 43%, 10%);
+}
+body{
+    background-color: var(--Verydarkblue);
+}
+.grid-container{
+    display: grid;
+    grid-template-columns: 250px 1fr 1fr 1fr;
+    grid-template-areas: 
+    "user-case work Play Study"
+    "user-case exercise social self-care";
+    gap: 15px;
+    width: 80%;
+    margin: 10% auto;
+}
+img{
+    width: 45%;
+    height: auto;
+    border: 2px solid white;
+    border-radius: 50%;
+}
+.user-case{
+    grid-area: user-case;
+    margin-right: 10px;
+    margin-bottom: 2.0em;
+    width: 100%;
+}
+.user-case-top{
+    background-color: var(--blue3);
+    padding: 15px;
+    border-radius: 10px;
+    font-size: 40px;
+    color: white;
+    position: relative;
+    z-index: 2;
+}
+.user-case-top span{
+    display: block;
+}
+.Report{
+    color: var(--PaleBlue);
+    font-size: 15px;
+}
+.user-case-btn{
+    background-color: var(--blue2);
+    padding: 20px;
+    font-size: 35px;
+    color: white;
+    border-radius: 10px;
+    height: 58%;
+    position: relative;
+    top: -0.5rem;
+}
+.user-case-btn p{
+    margin: 15px;
+}
+.user-case-btn p:hover{
+    color: var(--blue3);
+    cursor: pointer;
+}
+.steaker{
+    position: absolute;
+    right: 0;
+    top: 0;
+    
+}
+.item{
+    position: relative;
+    height: 80%;
+    bottom: -25%;
+    background-color: var(--blue2);
+    border-radius: 15px;
+    padding: 10px;
+    color: white;
+    
+}
+.row1{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    font-size: 18px;
+    /* width: 80%;
+    margin: auto; */
+    padding: 10px;
+}
+.row2{
+    /* width: 80%;
+    margin: 10px auto; */
+    text-align: center;
+    font-size: 30px;
+    margin-bottom: 2.5em;
+
+}
+.row2 p{
+    font-size: 50px;
+    margin: 5px;
+}
+.row2 span{
+    display: block;
+    margin: 2px;
+    font-size: 15px;
+    color: var(--PaleBlue);
+}
+.work{
+    position: relative;
+    grid-area: work;
+    background-color: var(--Light);
+    border-radius: 10px;
+}
+.Play{
+    position: relative;
+    grid-area: Play;
+    background-color: var(--Blue);
+    border-radius: 10px;
+}
+.Study{
+    position: relative;
+    grid-area: Study;
+    background-color: var(--Light2);
+    border-radius: 10px;
+}
+.exercise{
+    position: relative;
+    grid-area: exercise;
+    background-color: var(--Lime);
+    margin-top: 10px;
+    border-radius: 10px;
+}
+.social{
+    position: relative;
+    grid-area: social;
+    background-color: var(--Violet);
+    margin-top: 10px;
+    border-radius: 10px;
+}
+.self-care{
+    position: relative;
+    grid-area: self-care;
+    background-color: var(--Soft);
+    margin-top: 10px;
+    border-radius: 10px;
+    
+}
+@media (max-width: 950px) {
+        .grid-container{
+        grid-template-columns: max-content;
+        grid-template-areas: 
+        "user-case"
+        "work"
+        "Play" 
+        "Study"
+        "exercise"
+        "social"
+        "self-care";
+        width: 50%;
+        margin: 0 auto;
+    }
+    .user-case{
+        
+        padding: 10px;
+        position: relative;
+    }
+    .user-case-top{
+        font-size: 25px;
+        display: flex;
+        height: 75%;
+        align-items: center;
+    }
+    .user-case-top p{
+        display: flex;
+        justify-content: space-between;
+        font-size: 20px;
+        margin: 7px;
+        color: var(--PaleBlue);
+    }
+    .user-case-top .Report{
+        position: absolute;
+        top: 25px;
+    }
+    img{
+        width: 20%;
+    }
+    .user-case-btn {
+        display: flex;
+        flex-wrap: wrap;
+        justify-content: space-between;
+        align-content: center;
+        font-size: 15px;
+        height: 50;
+    }
+    .work{
+        margin-top: 10px;
+    }
+    .Play{
+        margin-top: 10px;
+    }
+    .Study{
+        margin-top: 10px;
+    }
+    /* .user-case-btn {
+        display: flex;
+        justify-content: space-between;
+        font-size: 20px;
+        align-content: center;
+    } */
+}
